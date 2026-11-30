@@ -40,7 +40,7 @@ case $cmd in
 
   start|stop) 
   # Check instance status; exit 1 if container has not been created
-  if [ $container_status -ne 0]; then # ... todo (done)
+  if [ $container_status -ne 0 ]; then # ... todo (done)
 	  echo "Container has not been created"
 	  exit 1
   fi
