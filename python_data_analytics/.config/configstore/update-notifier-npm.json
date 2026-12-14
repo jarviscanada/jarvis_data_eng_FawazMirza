@@ -1,10 +1,4 @@
 {
 	"optOut": false,
-	"lastUpdateCheck": 1797256609994,
-	"update": {
-		"latest": "12.2.3",
-		"current": "6.14.8",
-		"type": "major",
-		"name": "npm"
-	}
+	"lastUpdateCheck": 1797256609994
 }
